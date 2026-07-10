@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght=400;500;600;700;800&display=swap');
+body { font-family: 'Plus Jakarta Sans', sans-serif; }
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+.dark ::-webkit-scrollbar-thumb { background: #284266; }
+
+@media print {
+    body * {
+        visibility: hidden;
+    }
+    #print-nota-area, #print-nota-area * {
+        visibility: visible;
+    }
+    #print-nota-area {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        color: #000000 !important;
+        background: #ffffff !important;
+        font-family: 'Courier New', Courier, monospace;
+        padding: 20px;
+        font-size: 14px;
+    }
+}
